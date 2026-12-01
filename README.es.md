@@ -4,6 +4,16 @@
 
 Una aplicación meteorológica multiplataforma desarrollada en **Flutter** que ofrece pronósticos del tiempo detallados, visualización de datos mediante gráficos dinámicos, búsqueda de ubicaciones y geolocalización en tiempo real.
 
+## Screenshots
+
+<table> 
+  <tr>
+    <td width="33%" align="center"><img src="docs/currently.jpeg" alt="Currently" /></td>
+    <td width="33%" align="center"><img src="docs/hours.jpeg" alt="Hours" /></td>
+    <td width="33%" align="center"><img src="docs/weekly.jpeg" alt="Weekly" /></td>
+  </tr>
+</table>
+
 ## ✨ Características Principales
 
 * **📍 Geolocalización en Tiempo Real (GPS):** Obtención automática de las coordenadas del usuario para mostrar el clima actual, por horas y semanal de su ubicación exacta.
