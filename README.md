@@ -4,6 +4,12 @@
 
 A cross-platform weather application built with **Flutter** that provides detailed forecasts, dynamic data visualization charts, location search, and real-time geolocation.
 
+## Screenshots
+
+| Currently | Hours | Weekly |
+| :---: | :---: | :---: |
+| ![Currently](docs/currently.jpeg) | ![Hours](docs/hours.jpeg) | ![Weekly](docs/weekly.jpeg) |
+
 ## ✨ Key Features
 
 * **📍 Real-Time Geolocation (GPS):** Automatically retrieves the user's coordinates to display current, hourly, and weekly weather for their exact location.
