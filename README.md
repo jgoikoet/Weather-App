@@ -6,9 +6,13 @@ A cross-platform weather application built with **Flutter** that provides detail
 
 ## Screenshots
 
-| Currently | Hours | Weekly |
-| :---: | :---: | :---: |
-| ![Currently](docs/currently.jpeg) | ![Hours](docs/hours.jpeg) | ![Weekly](docs/weekly.jpeg) |
+<table> 
+  <tr>
+    <td width="33%" align="center"><img src="docs/currently.jpeg" alt="Currently" /></td>
+    <td width="33%" align="center"><img src="docs/hours.jpeg" alt="Hours" /></td>
+    <td width="33%" align="center"><img src="docs/weekly.jpeg" alt="Weekly" /></td>
+  </tr>
+</table>
 
 ## ✨ Key Features
 
